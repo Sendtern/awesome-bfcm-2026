@@ -1,6 +1,6 @@
 # Hosting & Cloud: Domains, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting & Cloud index](hosting-cloud.md). **35 deals** · Last updated: **2026-11-28** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting & Cloud index](hosting-cloud.md). **36 deals** · Last updated: **2026-11-28** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting 
 | [Faivelo, 80% off email hosting, $12 for the year, Black Friday 2026](https://faivelo.com/black-friday) | 80% off, $12 for the whole year (was $60), renews at $12 while you stay | $12/yr (was $60) | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Email hosting for your own domain. One plan covers unlimited mailboxes, aliases and domains, with webmail and calendar included. No code needed. New customers only, first 500… |
 | [FromSpace.si premium domain, $499, Black Friday 2026](https://domains.atom.com/lpd/name/FromSpace.si) | Black Friday price | $499 | 2026-11-30 | [X](https://x.com/YacineZarr/status/2122833103630516307) | Premium .SI domain via Atom; DM to acquire or make an offer; bundle deals available |
 | [Gname .co domain, $7.99 first year (was $20.99), Black Friday 2026](https://www.gname.com/us/price/co.html) | $7.99 first year (was $20.99) | $7.99 (was $20.99) | 2026-12-05 | [GitHub](https://github.com/MichaelCyger/Domains-Black-Friday-Cyber-Monday) | First year only; .co registration at Gname.com, Nov 27 to Dec 5, 2026 UTC |
+| [GoDaddy .io domains, $12.99 first year for DDC members, Black Friday 2026](https://www.godaddy.com/domains/discount-domain-club) | $12.99 first year (was $59.99) | $12.99 first year (was $59.99) | — | [GitHub](https://github.com/MichaelCyger/Domains-Black-Friday-Cyber-Monday) | DDC Domain Pro members only, first year only. |
 | [Host-Fusion, 50% off forever on NVMe and Elastic hosting, Black Friday 2026](https://www.host-fusion.com) | 50% off forever on new NVMe Hosting and Elastic Hosting signups | Example: 240 EUR/year becomes 120 EUR/year | — | [X](https://x.com/hostfusion/status/2120454270101188748) | Spanish hosting provider. Discount applies for life, including renewals, not just the first year. Tweet by @hostfusion Nov 11, 2026 links to the announcement article on… |
 | [HostGator, up to 84% off plus free domain, Black Friday 2026](https://www.hostgator.com/) | Up to 84% off plus free domain | — | — | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | Shared and WordPress hosting |
 | [Hosting.com, Black Friday prices on 12-month plans, Black Friday 2026](https://www.hosting.com/black-friday/) | Up to 89% off web hosting + free domain (as reported) | — | 2026-12-14 | [X](https://x.com/updatedreviews/status/2117696976112459831) | Hosting.com site says deals run Nov 2 to Dec 14 on 12-month plans. 89% figure from the X post, verify at checkout. |
