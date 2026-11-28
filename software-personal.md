@@ -1,6 +1,6 @@
 # Software & SaaS: Personal, Family & Learning Apps, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **17 deals** · Last updated: **2026-11-28** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **18 deals** · Last updated: **2026-11-28** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Proton Pass, 60% off Pass Plus ($1.99/mo), Black Friday 2026](https://proton.me/pass/black-friday) | 60% off Pass Plus and Pass Family; 50% off Proton Unlimited | Pass Plus $1.99/mo, billed $23.88 first 12 months (renews $35.88/yr); Pass Family $33.48 first 12 months… | — | [GitHub](https://github.com/thoughtcook/verified-black-friday) | New users eligible; existing users unlock via account.proton.me. Prices verified on the official page by the thoughtcook curated list, checked 2026-11-07; end date not stated on… |
 | [Speedify, extra 40% off 1-year and 3-year plans, Black Friday 2026](https://speedify.com/store/) | Extra 40% off 1-year and 3-year Individual and Family plans | 3-year Individual $107.99 (was $179.99); 1-year $4.50/mo (was $7.49/mo) | 2026-12-04 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | No code needed; bonds Wi-Fi, 4G/5G, Ethernet, Starlink; until Dec 4, 2026, 11:59 PM ET |
 | [Tim Visual Timer for Kids, 50% off lifetime, Black Friday 2026](https://apps.apple.com/us/app/visual-timer-for-kids-tim/id6771034858) | 50% off lifetime | $4.99 to $2.49 | 2026-11-30 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Auto-applied in-app, local prices vary; visual timers and first-then routines for children on iPhone and iPad; Nov 23 to Nov 30 |
+| [Wellness Project, 50% off, Black Friday 2026](https://wellnessproject.ai/black-friday) | 50% off | $49.99 (was $99.99) | 2026-11-30 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Fitness, nutrition, sleep and recovery tracking with wearable sync and AI coaching. 50% off first year of Pro: $49.99, then $99.99/year. No code. Ends Nov 30, 11:59 p.m. ET. |
 | [YumPal, 37% off, Black Friday 2026](https://elevenapril.com/yumpal) | 37% OFF · $29.99 → $18.99 · code BLACKFRIDAY | $18.99 (was $29.99) | 2026-11-30 | [GitHub](https://github.com/thephux/awesome-ios-black-friday) | Visual food memory journal: snap a meal worth remembering and it lands on a timeline, dated and pinned to where you ate it. Platforms: iOS. Dates: until Nov 30. |
 
 [← Back to Software & SaaS](software-saas.md) · [Back to the full list](README.md)
