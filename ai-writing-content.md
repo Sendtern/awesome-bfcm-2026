@@ -1,6 +1,6 @@
 # AI & Dev Tools: AI Writing & Content, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **26 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **27 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [Trinka, 40% off, Black Friday 2026](https://www.trinka.ai/) | 40% off | $48/yr (was $80) | 2026-11-30 | [GitHub](https://github.com/themacmarketer/bfstack) | AI writing assistant for academic and technical writing. Source: bfstack, checked 16 Nov 2026. |
 | [Tweetsmash, 30% off first year, Black Friday 2026](https://www.tweetsmash.com/pricing?code=BF2026) | 30% off first year | Yearly $69.30 (was $99); Reader $58.80 (was $84) | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday/blob/main/README.md) | X content platform: import bookmarks, search, newsletters and digests, export to Notion or Google Sheets, MCP access; code BF2026, new subscribers only, Nov 27 to Dec 1, 2026 |
 | [TypeBoost, 50% off first year of Pro annual, Black Friday 2026](https://typeboost.ai/) | 50% off first year of Pro annual | $30 (was $60) | 2026-11-30 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | AI writing in every app on Mac, plus an iPhone keyboard. Code TYPEBOOST50, web checkout only. |
+| [Upplai, 20% off, Black Friday 2026](https://www.uppl.ai/) | 20% off | $20 | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes CYBER20. AI resume writing and review packages. |
 | [Wordfully, 50% off first Pro payment with code BLACKFRIDAY2026, Black Friday 2026](https://www.wordfully.ai/c/BLACKFRIDAY2026) | 50% off first Pro payment with code BLACKFRIDAY2026 | $10 first month (was $20); $54 first year (was $108) | 2026-12-04 | [GitHub](https://github.com/Pimjo/black-friday-deals) | AI grammar checker and rephraser. First-time paying customers only; renewals at normal price. Sale Nov 12 to Dec 4, 2026. Listed in the Pimjo black-friday-deals list. |
 
 [← Back to AI & Dev Tools](ai-dev-tools.md) · [Back to the full list](README.md)
