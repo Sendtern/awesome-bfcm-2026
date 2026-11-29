@@ -1,6 +1,6 @@
 # Software & SaaS: Other Software & SaaS, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **537 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **536 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,6 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [airSlate, Save $144 to $240 on yearly SignNow Starter and Business plans, Black Friday 2026](https://partnerstack.signnow.com/coupons) | Save $144 to $240 on yearly SignNow Starter and Business plans | — | — | [GitHub](https://github.com/carmentune/black-friday-saas-deals) | End-to-end document workflow and business automation. |
 | [Almighty, 50% off, Black Friday 2026](https://indiegoodies.com/blackfriday) | 50% off | $7.49, $14.99 | 2026-11-30 | [GitHub](https://github.com/thoughtcook/verified-black-friday) | 50% lifetime $7.49 (was $14.99). Code INDIEGOODIESBF26. Listed on Indie Goodies Black Friday page. Nov 20-30, 2026 (official page JSON). |
 | [AmpiFire, Up to 80% off, Black Friday 2026](https://ampifire.com/home/black-friday/2026) | Up to 80% off | — | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Creates content and distributes it across news sites, podcasts and video platforms. |
-| [App Name, 50% off, Black Friday 2026](https://apps.apple.com/app/id000000000) | 50% off | $19.99 (was $39.99) | — | [GitHub](https://github.com/thephux/awesome-ios-black-friday) | Code BF26. One line on what it does. |
 | [App14, 75% off custom iOS and Android app, Black Friday 2026](https://app14.appetite.studio/black-friday) | 75% off | Starter GBP 3,999 to GBP 999; Advanced GBP 6,999 to GBP 1,999 | 2026-11-30 | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | Done-for-you app built and submitted in 14 days |
 | [AppBrisk, 50% off Pro lifetime, Black Friday 2026](https://appbrisk.candyyue.com/en/pricing/) | 50% off Pro lifetime | $5.99 to $2.99 | 2026-11-30 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday#readme) | Automatically applied at checkout, no code; up to 3 devices; Windows app launcher |
 | [Appfigures, 50% off monthly or annual plans for 12 months, Black Friday 2026](https://appfigures.com/platform/pricing) | 50% off monthly or annual plans for 12 months | Monitor $44.99 to $22.49/mo | 2026-11-30 | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026#readme) | Code BF2650; ASO and app intelligence; also listed in Pimjo and trungdq88 lists |
