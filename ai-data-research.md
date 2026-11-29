@@ -1,6 +1,6 @@
 # AI & Dev Tools: AI Data, Research & Analytics, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **4 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **5 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -8,5 +8,6 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [Meoz, 50% off with code BLACKFRIDAY2026, Black Friday 2026](https://meoz.ai/black-friday) | 50% off, code BLACKFRIDAY2026, applied automatically at checkout from the deal page | Annual $20 first year (was $40); Monthly $2.50 first month (was $5) | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | AI focus companion for macOS 14 or later: notices when attention drifts from a goal, with Session Lock, Commitment Lock and focus analytics in Pro. Sale Nov 27 to Dec 1, 2026.… |
 | [OffSeq Breach, 50% off, Black Friday 2026](https://breach.offseq.com/) | 50% off | — | 2026-12-03 | [GitHub](https://github.com/Dutchosintguy/osint-black-friday-2026) | Code BLACK (auto at checkout). Leaked-credential monitoring across breach datasets, forums and Telegram |
 | [Piloterr, 50% off first 3 months with code BLACKFRIDAY50, Black Friday 2026](https://www.piloterr.com/blackfriday) | 50% off first 3 months with code BLACKFRIDAY50 | $49 to $24.50/mo (example plan) | 2026-11-30 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Web scraping API that handles headless browsers and rotating proxies. Nov 9 to Nov 30, 2026. |
+| [ProWebLook, 30% off, Black Friday 2026](https://proweblook.com/black-friday) | 30% off | $6.99 (was $9.99) | 2026-12-16 | [['GitHub']](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Code BFCM2026. 30% off all one-time credit packs and subscriptions; WhatsApp 500 $6.99 (was $9.99), Email 10K $20.30 (was $29), Phone 10K $10.50 (was $15). One-time credits never… |
 
 [← Back to AI & Dev Tools](ai-dev-tools.md) · [Back to the full list](README.md)

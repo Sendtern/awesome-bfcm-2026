@@ -1,6 +1,6 @@
 # Other: Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **62 deals** in this category · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **63 deals** in this category · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **62 deals*
 | [aloSIM Travel eSIM Data Credit, $50 for $18.73 with code GET25, Black Friday 2026](https://www.stacksocial.com/sales/alosim-traveler-s-mobile-data-plan-pay-34-99-for-50-credit) | 62% off | $18.73 (was $50) | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y7ruip/) | StackSocial: $50 aloSIM Travel eSIM Data Credit for $18.73 with code GET25 (new aloSIM customers only, one per account). $100 credit tier also available for $37.49 with the same… |
 | [Apple Gift Card $100: free $15 Target GiftCard](https://www.target.com/p/-/A-80893567) | Free $15 Target GiftCard | $100 | 2026-11-29 | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y2qmog/) | Limit 1 per order; same offer at Best Buy (free $15 Best Buy eGift Card) |
 | [AT&T, AT&T Fiber from $35/mo (with wireless bundle) or 1 Gig + $100 Visa Reward Card & 3 mos YouTube TV;, Black Friday 2026](https://attmarketplace.partnerlinks.io/wireless-deals) | AT&T Fiber from $35/mo (with wireless bundle) or 1 Gig + $100 Visa Reward Card & 3 mos… | $35, $100, $0 | — | [GitHub](https://github.com/carmentune/best-black-friday-saas-deals) | Enterprise telecommunications, internet, and networking solutions. |
+| [ATLAS 1, 10% off, Black Friday 2026](https://atlas1.co/) | 10% off | — | 2026-12-04 | [['GitHub']](https://github.com/Shashankt255/black-friday-deals-2026) | Code BFCM2026. Online store for techwear and cyberpunk clothing, shoes and bags, free worldwide shipping and 30-day returns |
 | [Best Buy $100 gift card for $60, in-store only, Black Friday 2026](https://corporate.bestbuy.com/2026/black-friday-sale-deals/) | $100 gift card for $60 (40% off) | $60 (was $100) | — | [Reddit](https://www.reddit.com/r/buildapcsales/comments/1y5i9rp/) | In-store only, Nov 27 starting 6 AM; extremely YMMV |
 | [Best Buy, $100 Apple eGift Card plus $15 Best Buy eGift Card for $100, Black Friday 2026](https://www.bestbuy.com/product/100-apple-gift-card-app-store-apple-music-itunes-iphone-ipad-airpods-accessories-and-more-digital/J33V3X8545) | Buy $100 Apple eGift Card, get $15 Best Buy eGift Card free | $100 | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y1epqt/) | Apple eGift Card for App Store, Apple Music, iTunes |
 | [Costco $100 inKind One Restaurant eGift Card, $64.99 (35% off), Black Friday 2026](https://www.costco.com/p/-/4000233859) | 35% off | $64.99 (was $100) | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y64518/) | Costco members only, limit 5, today only; valid at thousands of participating restaurants, bars and cafes, redeem through the inKind app, delivered by email |

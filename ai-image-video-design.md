@@ -1,6 +1,6 @@
 # AI & Dev Tools: AI Image, Video & Design, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **118 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **119 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [Designkit Pro, 50% off first year of Pro Annual, Black Friday 2026](https://www.designkit.com/pricing) | 50% off first year of Pro Annual | — | 2026-11-30 | [X](https://x.com/Designkit_AI/status/2119990368242643226) | Designkit AI product photo and marketing graphics tool, Black Friday deal announced by @Designkit_AI on Nov 10, 2026: 50% off the first year of Designkit Pro Annual, Nov 10 to… |
 | [Diagramly, 25% off first year, Black Friday 2026](https://diagramly.ai/pricing) | 25% off the usual promotional price for the first year | Basic $39.60 to $29.70; Plus $71.60 to $53.70 | 2026-11-30 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday#readme) | Code BLACKFRIDAY26; new annual subscriptions; Basic renews at $99/yr and Plus at $179/yr; Paddle checkout; turn text, screenshots and whiteboard photos into editable diagrams… |
 | [DramaSo, 50% off first year of Pro yearly with code DRAMABF2026, Black Friday 2026](https://drama.so/en/pricing) | 50% off first year of Pro yearly | $280.80 to $140.40 | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code DRAMABF2026 (auto-applied); AI short drama generator, 9:16 vertical video for TikTok and Reels; Nov 13 to Dec 1 |
+| [Draw3D, 30% off, Black Friday 2026](https://draw3d.online/pricing) | 30% off | $6.30 (was $9) | 2026-12-01 | [['GitHub']](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Code CYBER30. Web-based AI 2D & 3D studio: place labeled spatial region boxes on a blank canvas, upload a rough sketch, or import a 3D blockout to render photorealistic visuals… |
 | [Eagle, 30% off, Black Friday 2026](https://eagle.cool) | 30% off | — | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Asset manager for images, designs and references with AI search. |
 | [Effect Video, 50% bonus credits on credit packs and annual plans, Black Friday 2026](https://effect.video/black-friday) | 50% bonus credits | — | 2026-12-01 | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | Auto-applied; AI photo-to-video effects with 29+ templates; Nov 24 to Dec 1 |
 | [EvidenceLens, 40% off Plus Lifetime, Black Friday 2026](https://evidence-lens.com/pricing?code=BW2026) | 40% off Plus Lifetime, code BW2026 | $26.99 (was $44.99) | 2026-12-01 | [GitHub](https://github.com/longseespace/mac-black-friday) | Summarizes YouTube videos, articles, PDFs and checks claims against research. iOS, iPadOS and web. Ends Dec 1, 09:00 CET. |
