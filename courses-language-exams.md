@@ -1,6 +1,6 @@
 # Courses & Learning: Language & Exam Prep, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Courses & Learning index](courses-learning.md). **19 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Courses & Learning index](courses-learning.md). **20 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Courses 
 | [Learn Hot English, 40% off, Black Friday 2026](https://pocketmags.com/learn-hot-english-magazine) | 40% off | — | 2026-11-29 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | English learning magazine. |
 | [Migaku, 60% off, Black Friday 2026](https://migaku.com/) | 60% off | $200 (was $499) | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Language learning toolkit for studying with native videos and flashcards. |
 | [Mochi Type, 54% off one-time unlock, Black Friday 2026](https://apps.apple.com/us/app/mochi-type-typing-practice/id6766949692?ct=bf26_twf&mt=12&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 54% OFF one-time unlock | $12.99 to $5.99 | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Mac App Store price, no code; guided touch-typing course plus practice in 21 languages; also in longseespace/mac-black-friday |
+| [MosaLingua, Lifetime $99, Black Friday 2026](https://mosalingua.com/) | Lifetime $99 | $99 | — | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Language learning apps and courses. |
 | [MosaLingua, lifetime access 99 EUR, Black Friday 2026](https://academy.mosalingua.com/black-friday/) | Lifetime access one payment | 99 EUR (plus VAT) | 2026-12-02 | [X](https://x.com/LASpanishCafe/status/2122263693362651264) | One payment for lifetime access to every course, including Spanish. 30-day refund. Ends 2 December. |
 | [Nihongo Lessons, 50% off All Access lifetime, Black Friday 2026](https://lessons.nihongo-app.com) | 50% off All Access lifetime | $149.99 (was $299.99) | 2026-12-02 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Learn Japanese vocabulary and grammar with sentence-based flashcards. Discount auto-applied in-app, no code needed. Listed in the twf-nikhila Awesome Black Friday list, offer… |
 | [Nihongo, 50% off Pro lifetime, Black Friday 2026](https://nihongo-app.com) | 50% off Nihongo Pro lifetime | $89.99 (was $179.99) | 2026-12-02 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Japanese dictionary for iPhone and iPad with camera lookup and flashcards automatically created from the words you look up. Discount auto-applied in-app, no code needed. Listed… |

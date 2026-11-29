@@ -1,6 +1,6 @@
 # Software & SaaS: Streaming, Media & Entertainment, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **29 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **30 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Paramount+, 50% off Premium annual, Black Friday 2026](https://www.paramountplus.com/) | 50% off Premium annual, code SAVEANNUAL50 | $69.99/yr (was $139.99) | — | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | CBS/Paramount streaming. |
 | [Peacock, Select plan $2.99/mo for 3 months, Black Friday 2026](https://www.peacocktv.com/) | — | $2.99 | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | NBCUniversal streaming service. |
 | [Qobuz, Up to 60% off, Black Friday 2026](https://www.qobuz.com/us-en/discover) | Up to 60% off | — | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes HOLIDAY26. Hi-res music streaming and download store. |
+| [Scaena: TV & Movie Tracker, 29% off, Black Friday 2026](https://apps.apple.com/us/app/scaena-tv-movie-tracker/id6787125515) | 29% off | $24.99 (was $34.99) | — | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | — |
 | [Soundiiz, 50% off, Black Friday 2026](https://soundiiz.com) | 50% off | — | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes BF2026. Transfers playlists between music streaming services. |
 | [STARZ 1-Year Streaming Subscription, $11.99, Black Friday 2026](https://www.starz.com/us/en/buy) | Annual $11.99 (reg. $69.99) | $11.99 for 12 months | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y5bcan/) | New and eligible returning subscribers; monthly plan $2.99/month for 3 months; renews at $11.99/month; limited-time offer, no end date stated |
 | [Trophikos, 80% off Lifetime Premium, Black Friday 2026](https://apps.apple.com/us/app/trophikos/id6773508921) | 80% off Lifetime Premium | $9.99 to $1.99 | 2026-12-01 | [GitHub](https://github.com/Pimjo/black-friday-deals#readme) | No code needed; one-time purchase; recipe and cocktail library for iPhone, iPad, Apple Watch and Apple TV |

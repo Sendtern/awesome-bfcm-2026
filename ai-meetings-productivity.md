@@ -1,6 +1,6 @@
 # AI & Dev Tools: AI Meetings, Notes & Productivity, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **25 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **26 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -8,6 +8,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [Blip AI, flat 50% off all plans, Black Friday 2026](https://www.blipai.app/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | Flat 50% OFF all plans, on every bill | Pro yearly $144 to $72/year; Pro monthly $15 to $7.50/month | 2026-12-02 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Code BLACKFRIDAY2026; discount applies for as long as subscribed, not just the first bill; Nov 23 - Dec 2, 2026 (11:59 PM PT); dictation and AI meeting notes |
 | [Decktopus, 66% off, Black Friday 2026](https://www.decktopus.com/) | 66% off | $3.40/mo billed yearly (was $10/mo) | 2026-12-11 | [GitHub](https://github.com/themacmarketer/bfstack) | AI presentation maker. Source: bfstack deal aggregator, verified against tracker PromptsRush/TechBonna, checked 15 Nov 2026. |
 | [DocuGenerate, 50% off all plans, Black Friday 2026](https://docugenerate.com/) | 50% off all plans | — | — | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | Document generation API |
+| [Elephas, 25% off, Black Friday 2026](https://elephas.app/pricing?utm_source=awesomebf&utm_medium=deal-list&utm_campaign=bf-2026) | 25% off | $14.25 (was $19) | — | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Private AI assistant that answers questions over your documents with file and page citations. |
 | [Emergent Labs, 50% off all plans (Standard $100/yr, Pro $1,000/yr, Team $1,500/yr) with code BLACKFRIDAY50, Black Friday 2026](https://get.emergent.sh/promo-code) | 50% off all plans (Standard $100/yr, Pro $1,000/yr, Team $1,500/yr) with code… | $100, $1,000, $1,500 | — | [GitHub](https://github.com/carmentune/best-black-friday-saas-deals) | Custom AI automation and enterprise LLM solutions. |
 | [Gixo Lex, 64% off Lite, Black Friday 2026](https://gixo.ai/products/legal#plans) | 64% off Lite | $5/mo (was $14/mo) | 2026-12-14 | [GitHub](https://github.com/Pimjo/black-friday-deals) | AI legal document drafting and review; 14-day no-card trial for eligible new users. Listed in Pimjo/black-friday-deals. |
 | [Gixo Lumen, 60% off Lite, Black Friday 2026](https://gixo.ai/products/presentations#plans) | 60% off Lite | $2/mo (was $5/mo) | 2026-12-14 | [GitHub](https://github.com/Pimjo/black-friday-deals) | AI presentations from notes and briefs; 14-day no-card trial for eligible new users; US pricing, local pricing varies. Listed in Pimjo/black-friday-deals. |

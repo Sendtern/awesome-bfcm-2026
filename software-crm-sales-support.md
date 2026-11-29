@@ -1,9 +1,10 @@
 # Software & SaaS: CRM, Sales & Support, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **17 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **18 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
+| [HelpCrunch, 40% off, Black Friday 2026](https://helpcrunch.com/) | 40% off | — | — | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Live chat, help desk and email for customer support. |
 | [InventoryQuick, $91 off first year of Pro yearly, Black Friday 2026](https://inventoryquick.com/black-friday) | $91 off first year of Pro yearly | $399 (was $490) for year one, then $490/yr | 2026-11-30 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Code BLACKFRIDAY. Web checkout only, once per customer. Item tracking for small businesses: stock levels, purchase and sales orders, transfers and tool check-out. Pro covers 500… |
 | [Kit, 50% off, Black Friday 2026](https://kit.com/pricing) | 50% off | $20 (was $39) | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Newsletter platform with email automations and digital product sales. |
 | [Kompressor, 47% off Lifetime, Black Friday 2026](https://apps.apple.com/app/apple-store/id6468196574) | 47% off Lifetime | $7.49 | 2026-12-01 | [GitHub](https://github.com/longseespace/mac-black-friday) | Code INDIEAPPSALES2026. Lifetime $14 to $7.49, one-time in-app purchase. Mac image converter, 50+ formats, fully offline. |

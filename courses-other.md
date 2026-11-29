@@ -1,6 +1,6 @@
 # Courses & Learning: Other Courses & Learning, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Courses & Learning index](courses-learning.md). **59 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Courses & Learning index](courses-learning.md). **60 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Courses 
 | [Unlearn, 56% off Unlearn Plus Lifetime, Black Friday 2026](https://unlearn.dev/pricing) | 56% off Lifetime | $399 | 2026-12-02 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Unlearn Plus Lifetime $899 to $399. Courses, workflows and agent skills for building with AI agents. |
 | [Uxcel, 62.5% off, Black Friday 2026](https://uxcel.com/uxcel-bfcm-live) | 62.5% off | — | 2026-11-30 | [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) | Interactive UI and UX lessons, assessments and certifications. |
 | [VimNinja, 34% off lifetime Pro, Black Friday 2026](https://www.vimninja.com/upgrade?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 34% OFF lifetime Pro | $29 to $19 | 2026-11-30 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Auto-applied; hands-on Vim course in a real Vim editor in the browser; also in trungdq88/Awesome-Black-Friday-Cyber-Monday |
+| [Vue School, 75% off, Black Friday 2026](https://vueschool.io/sales/blackfriday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | 75% off | $149 | — | [GitHub](https://github.com/meSingh/awesome-black-friday-dev-deals) | Video courses on Vue, Nuxt, Pinia, TypeScript and the tools around them |
 | [VueSchool, 87% off, $149 instead of $1,200, Black Friday 2026](https://vueschool.io/) | Early Bird 87% off | $149 (was $1,200) | 2026-11-24 | [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) | Premium, Unlearn.dev, Mastering Nuxt, Mastering Pinia. Learn Vue.js from core-team members. Ends Nov 24, 2026. Listed in greatfrontend/black-friday-cyber-monday-deals. |
 
 [← Back to Courses & Learning](courses-learning.md) · [Back to the full list](README.md)

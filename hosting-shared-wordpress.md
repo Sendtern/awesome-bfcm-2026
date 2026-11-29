@@ -1,6 +1,6 @@
 # Hosting & Cloud: Shared & WordPress Hosting, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting & Cloud index](hosting-cloud.md). **23 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting & Cloud index](hosting-cloud.md). **24 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting 
 | [InterServer, $12 a year hosting, Black Friday 2026](https://www.onlinedecoded.com/interserver-black-friday-discount/) | $12 a year | $12/year | — | [X](https://x.com/UmapathySekar/status/2123043203863720442) | Via onlinedecoded; web hosting deal |
 | [Kinsta, 3 months free on annual plans or 50% off first 3 months on monthly plans, Black Friday 2026](https://kinsta.com/black-friday/) | 3 months free annual; 50% off first 3 months monthly | — | 2026-12-01 | [GitHub](https://github.com/Pimjo/black-friday-deals) | New customers, no coupon needed; managed WordPress hosting; Nov 11 to Dec 1, 2026 |
 | [Kuberns, 50% off, Black Friday 2026](https://kuberns.com) | 50% off | — | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Deploy apps from a repo in minutes with managed cloud hosting. |
+| [Meku, 30% off, Black Friday 2026](https://meku.dev/blog/best-ai-black-friday-deals?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | 30% off | — | — | [GitHub](https://github.com/meSingh/awesome-black-friday-dev-deals) | Code BLFCM2026. AI app builder that turns a text prompt into a React and Tailwind CSS app, with hosting and GitHub export |
 | [PixelVault, 50% off Starter and Pro, Black Friday 2026](https://pixelvault.dev/blackfriday/) | 50% off | Starter or Pro for the first 3 monthly invoices | 2026-11-30 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BLACKFRIDAY2026, new paying customers only. Image hosting for developers and AI agents, zero egress fees. |
 | [Static.app, 35% off first payment with code BLACKFRIDAY35, Black Friday 2026](https://static.app/black-friday) | 35% off first payment | Starter $60 to $39/yr | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BLACKFRIDAY35; static website hosting |
 | [Static.run, 30% off yearly plans with code BLFCM2026, Black Friday 2026](https://static.run/pricing) | 30% off yearly plans with code BLFCM2026 | — | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Static site hosting with analytics and one-click deploy. Listed in the twf-nikhila Awesome Black Friday list, offer window Nov 17 to Dec 1, 2026. |

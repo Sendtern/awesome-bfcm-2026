@@ -1,6 +1,6 @@
 # AI & Dev Tools: AI Writing & Content, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **28 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **29 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [DuoTyping, 50% off first payment of Pro, code BFCM2026, Black Friday 2026](https://duotyping.com/pricing) | 50% off first payment of Pro, code BFCM2026 | Monthly $4.95 first month (was $9.90); yearly $44.95 first year (was $89.90) | 2026-12-13 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Underlines grammar, spelling and tone mistakes as you type in any app or site, with no daily limit on checks. Suggests your next few words when you pause (Tab to accept). Rewrite o |
 | [Eagerness, Launch price $69, Black Friday 2026](https://eagerness.ai/?ref=boltai) | Launch price $69 | $69 (was $99) | 2026-12-02 | [['GitHub']](https://github.com/longseespace/mac-black-friday) | A private AI for conversations and writing that runs entirely on your Mac. Talk or type, make your own bots, write long. Works offline. |
 | [GetGenie AI, 20% off annual packages, Black Friday 2026](https://getgenie.ai/deals/) | 20% off annual packages, auto-applied | — | — | [GitHub](https://github.com/imrishit98/Black-Friday-and-Cyber-Monday-Deals) | Advanced WordPress AI tool for SEO-optimized content and copywriting. End date not stated. |
+| [Ghost, Free, Black Friday 2026](https://ghost.org) | Free | — | — | [GitHub](https://github.com/carmentune/best-black-friday-saas-deals) | Modern publishing platform for blogs, newsletters, and subscriptions. |
 | [Gixo Quill, 60% off Lite, Black Friday 2026](https://gixo.ai/products/content#plans) | 60% off Lite | $2/mo (was $5/mo) | 2026-12-14 | [GitHub](https://github.com/Pimjo/black-friday-deals) | AI content drafting and editing workspace; 14-day no-card trial for eligible new users. Listed in Pimjo/black-friday-deals. |
 | [Gorby, 30% off 1-year and Lifetime licences, Black Friday 2026](https://gorby.app/offers/black-friday-2026/) | 30% off 1-year and Lifetime licences | 1-year $52.50 (was $75); Lifetime $105 (was $150) | 2026-12-15 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday/blob/main/README.md) | Self-editing app for writers on web, Windows and Mac; AI reworks only the sentence or paragraph you pick; code GORBYBF26, Nov 20 to Dec 15, 2026 |
 | [Grai, 30% off first billing cycle, Black Friday 2026](https://grai.page) | 30% off first billing cycle | $55.30/yr Solo Offline | 2026-11-30 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BF2026. Solo Offline $79 to $55.30/yr, Agency Protocol $99 to $69.30/mo or $790 to $553/yr. Offline cadence gate that flags AI-writing tells. |

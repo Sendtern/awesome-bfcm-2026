@@ -1,6 +1,6 @@
 # Software & SaaS: Social Media & Creators, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **42 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **43 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [surl.li, 60% off all plans, Black Friday 2026](https://surl.li/en/) | 60% OFF all plans | — | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | No code needed; URL shortener with MCP server |
 | [Talanoa, 30% off, Black Friday 2026](https://talanoa.email) | 30% off | — | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes BLACKFRIDAY. Mac email app with chat-style threads, to-dos, calendar and on-device AI. |
 | [Tickabee, 50% off first payment, Black Friday 2026](https://tickabee.com/black-friday-2026?utm_source=awesome-bfcm) | 50% off first payment with code OFF50 | — | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Social media scheduler for businesses, marketers and creators: draft posts with AI in ChatGPT or Claude, or write them yourself, then approve and schedule from the Tickabee… |
+| [TikTok Ads, Free, Black Friday 2026](https://getstartedtiktok.partnerlinks.io/jzbai1rr03yt) | Free | $200 (was $6,000) | — | [GitHub](https://github.com/carmentune/best-black-friday-saas-deals) | Ad management platform to reach audiences via short-form video. |
 | [Wavegrain, 20% off first payment with code BLACKFRIDAY20, Black Friday 2026](https://wavegrain.com/pricing) | 20% off first payment | — | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BLACKFRIDAY20, new customers; AI maker for TikTok slideshows and Instagram carousels with content calendar and MCP server; Nov 20 to Dec 1 |
 
 [← Back to Software & SaaS](software-saas.md) · [Back to the full list](README.md)
