@@ -1,6 +1,6 @@
 # Electronics: Computers & Components, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electronics index](electronics.md). **70 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electronics index](electronics.md). **71 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -37,6 +37,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electron
 | [Blackmagic Design 8TB Cloud Store Mini (4 x 2TB), $559 at B&H, Black Friday 2026](https://www.bhphotovideo.com/c/product/1702200-REG/blackmagic_design_bmd_dwclde_cldmini08_cloud_store_mini_8tb.html/overview) | — | $559 | — | [Reddit](https://www.reddit.com/r/buildapcsales/comments/1y45d9v/) | Network shared storage, 4 x 2TB SSD RAID. Posted on r/buildapcsales. |
 | [Crucial P3 Plus PCIe Gen4 NVMe 2TB SSD, $196.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0B25ML2FH) | — | $196.99 | — | [Reddit](https://www.reddit.com/r/buildapcsales/comments/1y66ivq/) | DRAM-less NVMe SSD, 2TB |
 | [CyberPowerPC Gamer Master Desktop, $1,279.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0DXVK2SLY) | — | $1,279.99 (list $1,499.99) | — | [X](https://x.com/technewsonweb/status/2123717560139137461) | AMD Ryzen 7 8700F, RTX 5060 Ti 8GB, 16GB DDR5, 1TB SSD, Windows 11 Home |
+| [CyberPowerPC Gamer Supreme Gaming PC, $1,599 (29% off), Black Friday 2026](https://www.walmart.com/ip/20973650464?classType=REGULAR) | 29% off | $1,599 (was $2,259.99) | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y9c1c5/) | Ryzen 7 9800X3D, Radeon RX 9070 GRE 12GB, 32GB DDR5, 2TB SSD. Free shipping. Via r/blackfriday. |
 | [CyberPowerPC Gamer Xtreme Desktop, $1141.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0DXVDC556) | 10% off | $1141.99 (list $1270.00) | — | [X](https://x.com/technewsonweb/status/2122644367592788398) | CyberPowerPC Gamer Xtreme, GXiVR8060A47, Intel Core i5-14400F, RTX 5060 8GB, 16GB DDR5, 1TB SSD desktop. Amazon US early Black Friday deal. |
 | [CyberPowerPC Gaming Desktop, Ryzen 7 9800X3D, RX 9070, 32GB DDR5, 1TB SSD, $1799.99 at Best Buy, Black Friday 2026](https://www.bestbuy.com/product/cyberpowerpc-gaming-desktop-amd-ryzen-7-9800x3d-2024-amd-radeon-rx-9070-16gb-32gb-ddr5-memory-1tb-ssd-storage-black/J3L7GQWRZC/sku/6668823) | — | $1799.99 | — | [Reddit](https://www.reddit.com/r/buildapcsales/comments/1y0724t/) | — |
 | [Dell 15.3-inch 2K touchscreen laptop, $549.99 at Best Buy, Black Friday 2026](https://9to5toys.com/2026/11/02/dell-latest-2k-touchscreen-windows-laptop-steal-best-buy-early-black-friday/) | $300 off | $549.99 (reg. $850) | — | [X](https://x.com/9to5toys/status/2117432573819232568) | Intel Core 5 Series 3, 8GB RAM, 512GB SSD. Best Buy US early Black Friday deal, via 9to5Toys. |

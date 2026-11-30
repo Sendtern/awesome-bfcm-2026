@@ -1,6 +1,6 @@
 # Electronics: Monitors, TVs & Projectors, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electronics index](electronics.md). **64 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electronics index](electronics.md). **65 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -38,6 +38,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electron
 | [Insignia 50-inch F50 Series 4K Fire TV, $179.99 at Amazon, Early Black Friday 2026](https://www.amazon.com/dp/B0F1DGM1TM) | 40% off | $179.99 (was $299.99), save $120 | — | [X](https://x.com/usatodayent/status/2121807961282469917) | Insignia 50-inch F50 Series LED 4K UHD Smart Fire TV with built-in Fire TV and Alexa Voice Remote. USA TODAY reports the Amazon deal Nov 14, 2026; ASIN B0F1DGM1TM confirmed as… |
 | [LG 27-inch UltraGear OLED Gaming Monitor 27GX700A-B, $399.99, Black Friday 2026](https://www.lg.com/us/monitors/lg-27gx700a-b-gaming-monitor) | — | $399.99 | — | [Reddit](https://www.reddit.com/r/buildapcsales/comments/1xyd108/) | — |
 | [LG 27UP850K-W 27-inch UltraFine 4K UHD Monitor, $259.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0DQFF7FBS) | — | $259.99 (list $349.99) | — | [X](https://x.com/technewsonweb/status/2123718995551645982) | 3840x2160 IPS, 95% DCI-P3, HDR400, USB-C 90W power delivery |
+| [LG 32" FHD 144Hz Gaming Monitor (32G403B), $119 (40% off), Black Friday 2026](https://www.walmart.com/ip/32-Gaming-FHD-VA-144Hz-1ms-MBR-AMD-FreeSync-VRR-Dynamic-Action-Sync-Black-Stabilizer-32G403B-W-AUS/20409253628) | 40% off | $119 (was $199) | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y9c0b7/) | 32-inch FHD VA display, 144Hz, AMD FreeSync, HDR10. Free shipping. Via r/blackfriday. |
 | [LG 34-inch UltraWide WQHD 144Hz Curved Monitor 34U640B-B, $279.99 (list $349.99) at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0GR7QW7MM) | $70 off | $279.99 (list $349.99) | — | [X](https://x.com/technewsonweb/status/2122989912379322416) | 34-inch UltraWide WQHD 144Hz FreeSync Premium curved monitor |
 | [LG 34U530A-W 34-inch UltraWide WFHD Monitor, $199.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0FLLSJ5PC) | — | $199.99 (list $269.99) | — | [X](https://x.com/technewsonweb/status/2123720416690831449) | 2560x1080 IPS, 100Hz, HDR400, USB-C, built-in speakers |
 | [LG 48-inch OLED evo AI G5 Series 4K Smart TV, $799 shipped or $699 in-store at Costco, Black Friday 2026](https://www.costco.com/p/-/lg-48-class---oled-evo-ai-g5-series---4k-smart-tv---allstate-3-year-protection-plan-bundle-included-for-5-years-of-total-coverage/4201033767) | $799 shipped, $699 in-store | $799 shipped, $699 in-store | — | [Reddit](https://www.reddit.com/r/buildapcsales/comments/1xzk5z4/) | 48-inch OLED evo AI G5 Series 4K Smart TV; includes Allstate 3-year protection plan bundle, 5 years total coverage |
