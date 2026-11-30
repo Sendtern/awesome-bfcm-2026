@@ -1,6 +1,6 @@
 # Software & SaaS: Mac & Desktop Apps, Utilities, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **385 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **386 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Appit Studio, 50% off, Black Friday 2026](https://appitstudio.com/) | 50% off | — | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Mac apps for customizing the Dock and menu bar. |
 | [AppRankHero, 30% off annual Pro and Studio, Black Friday 2026](https://apprankhero.com/pricing?utm_source=gh-trungdq88&utm_medium=deal&utm_campaign=black_friday_2026) | 30% OFF annual Pro and Studio plans | Pro $34.99 (was $49.99); Studio $87.49 (was $124.99) first year | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Code BLACKFRIDAY30; Nov 27 to Dec 1, 2026; native Mac ASO app |
 | [AppsByMo, 50% off every paid app, Black Friday 2026](https://appsbymo.app/?ref=twf-bf) | 50% off | Every paid app | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BLACKFRIDAY for Mac apps bought direct; App Store apps already half price, no code. 14 native, private Mac and iPhone apps. |
+| [Aqib Javed Mac apps Black Friday sale, up to 50% off, Black Friday 2026](https://aqibjaved.dev/black-friday/?ref=reddit-macapps) | Up to 50% off | $4.99 lifetime per app, $14.99 all four | 2026-12-25 | [Reddit](https://www.reddit.com/r/AppGiveaway/comments/1y93v65/ios_macosupto_50_off_black_friday_sale_on_my_four/) | Notchet 50% off $4.99 lifetime, Offload 38% off $4.99, DisplayShift 29% off $4.99, Scrollwise free with Pro $2.99. Sale keys work until Dec 25. |
 | [Assignee, 30% off with code BFCM26, Black Friday 2026](https://www.assignee.app/) | 30% off, code BFCM26 | — | 2026-11-30 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Lightning-fast app switcher for macOS. Sale until Nov 30, 2026. Listed in the trungdq88 Awesome Black Friday list, Nov 15, 2026. |
 | [Atelier, 50% off, Black Friday 2026](https://appsbymo.app/atelier/) | 50% off | — | — | [GitHub](https://github.com/labex-labs/black-friday-cyber-monday-deals) | Code BLACKFRIDAY; Mac app by appsbymo |
 | [Atzuno Safe Data Cleaner, 50% off, Black Friday 2026](https://www.atzuno.com/go/gh-1128-bf-twf/safe-data-cleaner/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 50% off | $12.49 (was $24.99) | 2026-12-06 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BF50. Mac cleaner that rates every item Safe, Review, Backup recommended or Protected and deletes nothing until you approve it |

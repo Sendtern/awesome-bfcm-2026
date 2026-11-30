@@ -1,6 +1,6 @@
 # Electronics: Wearables & Smartwatches, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electronics index](electronics.md). **18 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electronics index](electronics.md). **19 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Electron
 | [Apple Watch Series 12, $329 at Amazon, Black Friday 2026](https://consequence.net/2026/11/apple-watch-series-12-black-friday-amazon-deal/) | $70 off | $329 (list $399) | — | [X](https://x.com/consequence/status/2122395644497371455) | Record-low price at Amazon, via Consequence. |
 | [Apple Watch Series 12, Milanese Loop, $429 at Amazon, Black Friday 2026](https://www.amazon.com/Apple-Smartwatch-Bronze-Aluminum-Milanese/dp/B0HJ9SNKPN) | 14% off | $429.00 (list $499.00) | — | [X](https://x.com/technewsonweb/status/2122380131029369160) | Dark Bronze Aluminum Case, Milanese Loop M/L. |
 | [Apple Watch Series, Dark Bronze Aluminum Case with Milanese Loop, $429.00, Amazon US Early Black Friday 2026](https://www.amazon.com/dp/B0HJ9SNKPN) | 14% off (list $499.00) | $429.00 | — | [X](https://x.com/technewsonweb/status/2122050247887335442) | Amazon US Early Black Friday deal; 46mm GPS smartwatch; via @technewsonweb. |
+| [Apple Watch Ultra 4 (GPS + Cellular, 49mm), $649, Black Friday 2026](https://www.amazon.com/dp/B0HJ9SL1SM) | $150 off | $649 (was $799) | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y97npc/) | Amazon. Natural Titanium Case with Desert Alpine Loop. Other configurations vary by band size. |
 | [Apple Watch Ultra GPS + Cellular 49mm Natural Titanium Milanese Loop, 659 GBP (RRP 749 GBP), Amazon UK Black Friday 2026](https://www.amazon.co.uk/dp/B0FQFNNLBH) | 12% off | 659 GBP (RRP 749 GBP) | — | [X](https://x.com/technewsonweb/status/2123226444872773936) | — |
 | [Garmin fenix 8 Pro 47mm, $849.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0FPMGFV9G) | 23% off | $849.99 (list $1,099.99) | — | [X](https://x.com/technewsonweb/status/2122253300087284105) | 47mm, Sapphire, DLC Titanium, inReach Technology, AMOLED multisport smartwatch. Amazon US early Black Friday deal. |
 | [Garmin fenix 8 Sapphire 51mm, $849.99, Amazon US Early Black Friday 2026](https://www.amazon.com/dp/B07gNDAfx) | 23% off | $849.99 (was $1099.99) | — | [X](https://x.com/technewsonweb/status/2122174895807463538) | Amazon US Early Black Friday Deal; DLC Titanium, Black/Pebble Gray, AMOLED multisport smartwatch |

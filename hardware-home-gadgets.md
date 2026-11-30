@@ -1,6 +1,6 @@
 # Hardware/Gadgets: Home, Travel & Everyday Gadgets, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hardware/Gadgets index](hardware-gadgets.md). **55 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hardware/Gadgets index](hardware-gadgets.md). **56 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hardware
 | [Dreame D20 Air Plus Robot Vacuum and Mop, $199.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0G5XVMVJN) | — | $199.99 (list $349.99) | — | [X](https://x.com/technewsonweb/status/2123391306760097953) | — |
 | [Dreame D30 Ultra Robot Vacuum and Mop, $379.96 (list $599.99) at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0GQSGPQZ9) | $220.03 off | $379.96 (list $599.99) | — | [X](https://x.com/technewsonweb/status/2122985660441375221) | 25,000Pa suction, mop lifting, multifunctional base station |
 | [eufy E25 Robot Vacuum and Mop, $569.96 (list $999.99) at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0FK2HPNCB) | $430.03 off | $569.96 (list $999.99) | — | [X](https://x.com/technewsonweb/status/2122987012898566544) | 20,000 Pa, HydroJet roller mop, all-in-one station, AI obstacle avoidance |
+| [Flashforge Creator 5 Pro 4-Toolhead 3D Printer, $504.66, Black Friday 2026](https://s.click.aliexpress.com/e/_c3oiN5u1) | $130 off code BFUS130 + $100 store coupon + $35 PayPal | $504.66 | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y97yds/) | AliExpress. Codes BFUS130 and QL7M2A6AAMAV, extra $35 off with PayPal or PayPal Pay Later. Free shipping. |
 | [Flashforge Creator 5 Pro 4-Toolhead Multicolor 3D Printer, $629.25 at AliExpress, Black Friday 2026](https://www.aliexpress.com/item/3256812665409104.html) | $629.25 with code USBF120 | $629.25 | — | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y32zc8/) | Promo code USBF120 at checkout; free shipping from US warehouse. |
 | [Garmin fenix 8 Sapphire 47mm AMOLED Smartwatch, $749.99 at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0DD5PTPT8) | — | $749.99 (list $999.99) | — | [X](https://x.com/technewsonweb/status/2123471322923848017) | — |
 | [Garmin Forerunner (Black/Amp Yellow), $299.99 (list $449.99) at Amazon, Black Friday 2026](https://www.amazon.com/dp/B0BS1T488Z) | $150 off | $299.99 (list $449.99) | — | [X](https://x.com/technewsonweb/status/2123007270577398251) | Running smartwatch; different color variant from the Powder Gray row already in Notion |

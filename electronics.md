@@ -1,6 +1,6 @@
 # Electronics: Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **244 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **245 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Group | Deals |
 | --- | ---: |
@@ -9,7 +9,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **244 deals
 | [Phones & Tablets](electronics-phones-tablets.md) | 27 |
 | [Audio, Headphones & Speakers](electronics-audio.md) | 12 |
 | [Cameras & Drones](electronics-cameras-drones.md) | 16 |
-| [Wearables & Smartwatches](electronics-wearables.md) | 18 |
+| [Wearables & Smartwatches](electronics-wearables.md) | 19 |
 | [Smart Home & Appliances](electronics-smart-home.md) | 2 |
 | [Other Electronics](electronics-other.md) | 35 |
 
