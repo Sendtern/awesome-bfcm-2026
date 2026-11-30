@@ -1,6 +1,6 @@
 # Software & SaaS: Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **1776 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **1777 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Group | Deals |
 | --- | ---: |
@@ -17,6 +17,6 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **1776 deal
 | [Productivity & Project Management](software-productivity-project.md) | 160 |
 | [Mac & Desktop Apps, Utilities](software-mac-desktop.md) | 385 |
 | [Personal, Family & Learning Apps](software-personal.md) | 22 |
-| [Other Software & SaaS](software-other.md) | 537 |
+| [Other Software & SaaS](software-other.md) | 538 |
 
 [← Back to the full list](README.md)

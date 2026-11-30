@@ -1,6 +1,6 @@
 # Software & SaaS: Other Software & SaaS, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **537 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **538 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -299,6 +299,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Navicat, 30% off, Black Friday 2026](https://www.navicat.com/en/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | 30% off | — | — | [GitHub](https://github.com/meSingh/awesome-black-friday-dev-deals) | Desktop database client for MySQL, PostgreSQL, SQL Server, Oracle, SQLite and MongoDB |
 | [Neura Rush: Brain Puzzle Games, 50% off, Black Friday 2026](https://apps.apple.com/us/app/id6746837300) | 50% off | $9.99 (was $19.99) | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes BLACKWEEK. |
 | [NewsDemon, Black Friday 2026 Stage 1, unlimited Usenet](https://www.newsdemon.com/black-friday-2026/) | Stage 1: $0.50/mo first 2 months, or $25.05 for 15 months | $0.50/mo for first 2 months then $28/yr; or $25.05 for 15 months, renews $25.05/yr | — | [Reddit](https://www.reddit.com/r/usenet/comments/1xgr016/newsdemon_black_friday_2026_has_begun_three/) | Full unlimited plan, 5,919 days retention, 50 SSL connections, 30-day money-back guarantee. Stage 1 of 3. No expiry stated in the post. |
+| [NexaPilot, 40% off, Black Friday 2026](https://nexapilot.xyz/pricing) | 40% off | $11.40/mo | 2026-12-07 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Accounts-receivable and payment reminder tool with Xero and QuickBooks Online sync Code: CYBER40 |
 | [Ninja Compress Pro Lifetime, 50% off, Black Friday 2026](https://ninjacompress.app/?utm_source=awesome-black-friday&utm_medium=referral&utm_campaign=black-friday-2026) | 50% off Ninja Pro Lifetime | $9.99 App Store (was $19.99); $7.49 Google Play (was $14.99) | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Video compressor for iPhone and Android; on-device, no upload; no code needed; Nov 25 to Dec 1, 2026 |
 | [Nintendo eShop, $50 off, Black Friday 2026](https://www.nintendo.com/us/store/showroom/black-friday-cyber-monday/) | $50 off | — | — | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Nintendo's digital store for Switch games. |
 | [Nocala, free lifetime unlock, Black Friday 2026](https://apps.apple.com/app/apple-store/id6804729183?pt=118835098&ct=Nocala:%20Black%20Friday%202026&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | FREE lifetime unlock | $0 (normally $39.99) | 2026-12-06 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Claim on the in-app paywall, no code needed; iOS app |

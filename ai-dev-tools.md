@@ -1,10 +1,10 @@
 # AI & Dev Tools: Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **588 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **589 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Group | Deals |
 | --- | ---: |
-| [AI Image, Video & Design](ai-image-video-design.md) | 125 |
+| [AI Image, Video & Design](ai-image-video-design.md) | 126 |
 | [AI Audio, Voice & Music](ai-audio-voice-music.md) | 42 |
 | [AI Writing & Content](ai-writing-content.md) | 29 |
 | [AI Marketing & SEO](ai-marketing-seo.md) | 20 |
