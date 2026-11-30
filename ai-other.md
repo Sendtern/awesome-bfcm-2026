@@ -1,6 +1,6 @@
 # AI & Dev Tools: Other AI & Dev Tools, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **148 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **149 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -61,6 +61,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [Google AI Pro Annual Plan: $99.99, 50% off, Black Friday 2026](https://one.google.com/ai?sc=IgIQAVIGCgQIJBAD) | 50% off | $99.99/year | 2026-11-26 | [Reddit](https://www.reddit.com/r/blackfriday/comments/1y2rw7f/) | Eligible existing subscribers only; Google AI Plus also up to 50% off |
 | [GrackerAI, 20% off with code BF2026, Black Friday 2026](https://gracker.ai/blog/black-friday-deals) | 20% off with code BF2026 | Individual $79.20/mo (was $99/mo) | 2026-12-15 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | AI search visibility (AEO and GEO) for cybersecurity and B2B SaaS. Listed in the twf-nikhila Awesome Black Friday list. |
 | [GridPin, 40% off one-time Snapshot, Black Friday 2026](https://gridpin.dev/buy?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#snapshot) | 40% OFF one-time Snapshot | $119 (was $199) | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Auto-applied; paid in USDC; offline geocoder for 13 countries; also in trungdq88/Awesome-Black-Friday-Cyber-Monday |
+| [Grunz Box, Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular, Black Friday 2026](https://grunzau.com) | — | $1,499 | — | [GitHub](https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday) | Pre-order, chip, performance, and ship dates are not yet published. · via @behrnt-slatgng |
 | [GTmetrix, 40% off all plans with code BF2026 through Dec 2, Black Friday 2026](https://gtmetrix.com/) | 40% off all plans | — | 2026-12-02 | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | Code BF2026; website performance testing and monitoring |
 | [Halopen, 30% off first payment on Pro plans, Black Friday 2026](https://halopen.com/pricing/) | 30% off first payment on any Pro plan | Lifetime $199 to $139.30, Annual $99 to $69.30, Monthly $12 to $8.40 | 2026-12-31 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code HOLIDAY; native Mac dictation; Black Friday and holiday sale, now to Dec 31, 2026. Prices updated Nov 22, 2026 per trungdq88 list (was Lifetime $499 to $349.30, Annual $179… |
 | [HeyTheo, First year Pro $7/mo, Pro Max $14/mo, Black Friday 2026](https://heytheo.io/pricing) | — | Pro $7/mo; Pro Max $14/mo (first year) | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | AI stock research with bull and bear cases. |

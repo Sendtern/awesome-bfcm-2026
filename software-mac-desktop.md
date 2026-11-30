@@ -1,6 +1,6 @@
 # Software & SaaS: Mac & Desktop Apps, Utilities, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **384 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **385 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -79,6 +79,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Copet, 60% off, Black Friday 2026](https://andretan0.gumroad.com/l/btdicz/BLACKFRIDAY) | 60% off | $3.82 | 2026-11-28 | [GitHub](https://github.com/s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps) | Desktop pet for macOS. Code BLACKFRIDAY. Listed in the s1ntoneli list. |
 | [Copia, 50% off, Black Friday 2026](https://copia.flarer.co/) | 50% off | $19.99 | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Codes NOVEMBER50. Clipboard manager for Apple silicon Macs. |
 | [Copy Text Easily, 30% off lifetime with code 30BF2026, Black Friday 2026](https://devapt.com/copy-text-easily/) | 30% off lifetime license, code 30BF2026 | $20.30 (was $29) | 2026-12-02 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Includes all future updates; Nov 12 to Dec 2, 2026; one-click copy with searchable clipboard history. |
+| [Copyfern, 35% off, $12.99 lifetime, Black Friday 2026](https://codethere.gumroad.com/l/Copyfern/CPFBF2026) | 35% off | $12.99 | 2026-12-04 | [GitHub](https://github.com/longseespace/mac-black-friday) | Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. Code CPFBF2026. Lifetime $12.99 (regular $19.99). |
 | [CopyPasta, 50% off all licenses with code BLACKFRIDAY26, Black Friday 2026](https://usecopypasta.com/) | 50% off all licenses, code BLACKFRIDAY26 | Personal $7.50 (was $14.99); Plus $15 (was $29.99); Studio $20 (was $39.99) | 2026-12-06 | [GitHub](https://github.com/dqhieu/black-friday-deals) | Private-by-default clipboard manager for macOS that opens from the notch. One-time purchase. Sale Nov 14 to Dec 6, 2026. Listed in the dqhieu black-friday-deals list, Nov 15, 2026. |
 | [CopyShelf, 50% off one-time purchase, Black Friday 2026](https://apps.microsoft.com/detail/9NZJBHT8MQ5T) | 50% off one-time purchase | — | — | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Clipboard manager for Windows; Microsoft Store |
 | [Cozy, 50% off license with code BLACKFRIDAY, Black Friday 2026](https://cozyjournal.app) | 50% off license with code BLACKFRIDAY | $49 to $24.50 | 2026-11-30 | [GitHub](https://github.com/longseespace/mac-black-friday) | Private journal for Mac, Windows and iPhone with entries stored as local files. One-time purchase. Nov 23 to Nov 30, 2026 (Pacific time). |

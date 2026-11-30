@@ -1,6 +1,6 @@
 # AI & Dev Tools: Developer Tools, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **60 deals** · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev Tools index](ai-dev-tools.md). **61 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [AI & Dev
 | [Shadcnblocks, 40% off everything, Black Friday 2026](https://www.shadcnblocks.com/pricing) | 40% off everything | — | 2026-11-30 | [GitHub](https://github.com/hehachris/awesome-black-friday-for-vibe-coders) | Code SHADCNBLOCKSFRI40; blocks, components and templates for shadcn/ui and Tailwind CSS; ends Nov 30; from the hehachris awesome-black-friday-for-vibe-coders list |
 | [ShadcnSpace, 40% off, Black Friday 2026](https://shadcnspace.com) | 40% off, coupon BFCM | $77 (was $129) | 2026-12-03 | [GitHub](https://github.com/Pimjo/black-friday-deals) | 1,400+ shadcn/ui components, blocks, templates, Figma UI kits, MCP and CLI tools for React and Next.js. |
 | [ShipAhead, 50% off, Black Friday 2026](https://shipahe.ad) | 50% off | — | 2026-12-31 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Auto-applied. Ship your SaaS in a weekend with Nuxt Starter Kit. |
+| [ShipRust, 70% off, Black Friday 2026](https://shiprust.com/#pricing) | 70% off | $299 once | 2026-12-05 | [GitHub](https://github.com/Pimjo/black-friday-deals) | Generate a Rust SaaS starter with Axum, Maud, SQLx and PostgreSQL. Lifetime access $999 to $299 once, no code needed. |
 | [SoarStarter, 20% off All-Access Bundle, Black Friday 2026](https://soarstarter.com/) | 20% off All-Access Bundle | $199 (was $249) | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals) | Code BF2026; starter kits for web, mobile and desktop |
 | [SpriteCanvas, 30% off first month Starter or Pro, Black Friday 2026](https://spritecanvas.com/pricing/) | 30% off the first month of Starter or Pro monthly | Starter $12 to $8.40/mo; Pro $29 to $20.30/mo | 2026-12-01 | [GitHub](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals#readme) | No code, applied at checkout; first subscription only; Nov 21 to Dec 1, 2026; AI sprite sheet generator for 2D games, describe or upload a character, animate it, export PNG… |
 | [SQLPro Studio, 50% off first year or 25% off lifetime, Black Friday 2026](https://apps.apple.com/us/app/sqlpro-studio/id985614903?mt=12) | 50% off first year of yearly with code BFHALFOFF, or 25% off lifetime with code BFLIFETIME | — | 2026-12-01 | [Reddit](https://www.reddit.com/r/MacOS/comments/1xngo0c/indie_mac_apps_that_have_already_confirmed_black/) | Native database client for macOS, iOS, Android and Windows for MySQL, PostgreSQL, SQL Server, SQLite, Oracle and Snowflake. From the r/MacOS confirmed-deals thread; thread lists… |
