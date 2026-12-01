@@ -1,6 +1,6 @@
 # Hosting & Cloud: Domains, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting & Cloud index](hosting-cloud.md). **36 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting & Cloud index](hosting-cloud.md). **37 deals** · Last updated: **2026-12-01** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -40,5 +40,6 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Hosting 
 | [Static.run, 30% off all paid plans with code BLFCM2026, Black Friday 2026](https://static.run/) | 30% off all paid plans, recurring | — | 2026-12-01 | [GitHub](https://github.com/Pimjo/black-friday-deals) | Code BLFCM2026; static website hosting with free SSL and custom domains |
 | [VentraIP, 30% off .com registrations, Black Friday 2026](https://ventraip.com.au/blog/black-friday-sale-2026/) | 30% off .com new registrations, up to 5 years | — | 2026-12-03 | [GitHub](https://github.com/MichaelCyger/Domains-Black-Friday-Cyber-Monday) | New registrations only. Australian registrar. Collapsed from per-TLD rows in the MichaelCyger domain list. |
 | [WordPress.com, extra 25% off new annual and multi-year plans, Black Friday 2026](https://wordpress.com/black-friday-2026/) | Extra 25% off new annual and multi-year plans | — | 2026-12-01 | [GitHub](https://github.com/thoughtcook/verified-black-friday) | Announced, not yet live: sale runs Nov 27 to Dec 1, 2026, ends Dec 1 at 11:59 PM UTC. Annual and multi-year plans only (not monthly). Existing customers eligible on a new annual… |
+| [WORLDBUS, $6.99/1st year .GE Domain Registration, Black Friday 2026](https://lowendtalk.com/discussion/comment/4983682/#Comment_4983682) | — | $6.99/first year | — | [GitHub](https://github.com/azjhf-dev/blackest-friday-deals) | Code BF2026. New 1-year .GE domain registration. Quantity: 100. Flash deal from the LowEndTalk Blackest Friday megathread, posted Nov 30, 2026; price as posted, verify stock and… |
 
 [← Back to Hosting & Cloud](hosting-cloud.md) · [Back to the full list](README.md)

@@ -1,6 +1,6 @@
 # Games: Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **121 deals** in this category, grouped below by what each product is for · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md). **121 deals** in this category, grouped below by what each product is for · Last updated: **2026-12-01** (Asia/Saigon, UTC+7)
 
 | Group | Deals |
 | --- | ---: |

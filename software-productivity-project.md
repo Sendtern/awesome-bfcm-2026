@@ -1,6 +1,6 @@
 # Software & SaaS: Productivity & Project Management, Black Friday & Cyber Monday 2026 Deals
 
-Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **160 deals** · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
+Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software & SaaS index](software-saas.md). **161 deals** · Last updated: **2026-12-01** (Asia/Saigon, UTC+7)
 
 | Deal | Discount | Price | Expires | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@ Part of [Awesome Black Friday & Cyber Monday 2026 Deals](README.md) · [Software
 | [Jetfold, 40% off, Black Friday 2026](https://jetfold.app) | 40% off | $5.99 | 2026-11-30 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Markdown notes app with canvas, version control and vim mode. |
 | [Jotform, 60% off annual Bronze, Silver and Gold plans, Black Friday 2026](https://www.jotform.com/pricing/) | 60% off annual Bronze, Silver and Gold plans | — | — | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026) | Drag-and-drop form builder with AI agents for registrations, orders and payments. No dates stated in the Shashankt255 list (cross-ref pass #4, Nov 23, 2026). |
 | [Kanbanero, 44% off, Black Friday 2026](https://kanbanero.app) | 44% off | $4.99 (was $8.99) | 2026-12-01 | [GitHub](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026) | Simple kanban app for macOS that stores each board as a plain YAML file. |
+| [Kanko, $5 one-time Cyber Monday price (was $12), Black Friday 2026](https://getkanko.com/?utm_source=boltai&utm_medium=directory&utm_campaign=kanko-cyber-monday) | $5 one-time (was $12) | $5 one-time (was $12) | 2026-12-04 | [GitHub](https://github.com/longseespace/mac-black-friday) | No code, applied at checkout. Then the $12 launch price returns, and $19 after Dec 24. 14-day free trial, no account. Apple silicon, macOS 26 or newer. Mac app: mark part of your… |
 | [KillSwitch, 30% off perpetual licence, Black Friday 2026](https://killswitch.prodigysolutions.tech/?utm_source=tonydinh) | 30% OFF perpetual licence | Solo $49 to $34.30; Duo $79 to $55.30 | 2026-12-01 | [GitHub](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) | Code BLACKFRIDAY2026; pay once, keep forever; Nov 25 - Dec 1, 2026; 1-click native macOS focus blocker, 7-day free trial, no card |
 | [Kiri, 50% off Lifetime, Black Friday 2026](https://project-kiri.com/pricing?utm_source=bf-shashankt255) | 50% off Lifetime | EUR 19.50 lifetime | 2026-12-01 | [GitHub](https://github.com/Shashankt255/black-friday-deals-2026/blob/main/README.md) | Code BF2026. Focus timer in one browser tab. Added to Shashankt255 list 2026-11-26. |
 | [Krisp, 55% off annual plans with code KRISPBF2026, Black Friday 2026](https://krisp.ai/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | 55% off annual plans with code KRISPBF2026 | — | — | [GitHub](https://github.com/meSingh/awesome-black-friday-dev-deals) | AI meeting assistant with noise cancellation, transcription and meeting notes |
